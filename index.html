@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Spending Reality Check</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Spending Reality Check</h1>
+  <p class="subtitle">That small daily habit… is it really small?</p>
+
+  <div class="card">
+    <input type="number" id="dailyCost" placeholder="Enter daily expense (₹)">
+    <button onclick="calculate()">Reveal Reality</button>
+
+    <div id="result" class="hidden">
+      <h2 id="monthly"></h2>
+      <h2 id="yearly"></h2>
+      <p id="comparison"></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
